@@ -1,0 +1,37 @@
+body {
+    background-color: white;
+    background-image: url('../assets/img/img1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+form {
+    /* Define el ancho máximo del formulario para que no sea demasiado grande en pantallas amplias */
+    max-width: 400px;
+    
+    /* Asegura que el formulario ocupe el 100% del ancho de su contenedor padre,
+       pero sin superar el 'max-width' */
+    width: 100%;
+    
+    /* Crea un fondo degradado semi-transparente, que es la base del efecto "glassmorphism" */
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.25), /* Un blanco con 25% de opacidad */
+        rgba(255, 255, 255, 0.05)  /* Un blanco con 5% de opacidad */
+    );
+    
+    /* Aplica un filtro de desenfoque a los elementos que están detrás del formulario,
+       creando el popular efecto de "vidrio esmerilado" o "frosted glass" */
+    backdrop-filter: blur(10px);
+    /* Redondea las esquinas del formulario para un aspecto más suave y moderno */
+    border-radius: 20px;
+    /* Agrega un borde sutil para darle la apariencia de un borde de vidrio */
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    /* Añade una sombra para dar la ilusión de que el formulario está flotando sobre la página */
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+    /* Agrega espacio interno (relleno) para que el contenido no se pegue a los bordes */
+    padding: 20px;
+}
